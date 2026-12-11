@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --emerald-deep: #064E3B;
+    --emerald-mid: #065F46;
+    --emerald-accent: #047857;
+    --ivory-canvas: #FAF8F2;
+    --cream-surface: #F4EFE6;
+    --paper-card: #FFFFFF;
+    --gold-muted: #B58E3C;
+    --gold-light: #D4AF5A;
+    --charcoal-text: #1C2420;
+    --charcoal-muted: #4A5550;
+    --hairline-border: rgba(6, 78, 59, 0.12);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: "Noto Naskh Arabic", "Plus Jakarta Sans", system-ui, sans-serif;
+    background-color: var(--ivory-canvas);
+    color: var(--charcoal-text);
+  }
+}
+
+.font-arabic {
+  font-family: "Scheherazade New", "Noto Naskh Arabic", "Amiri", serif;
+  font-feature-settings: "kern" 1, "liga" 1, "calt" 1;
+}
+
+.font-urdu {
+  font-family: "Noto Nastaliq Urdu", "Noto Naskh Arabic", serif;
+  line-height: 2.15;
+}
+
+.font-urdu-ui {
+  font-family: "Noto Naskh Arabic", "Plus Jakarta Sans", sans-serif;
+}
+
+.font-latin {
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+.islamic-lattice-bg {
+  background-color: #FAF8F2;
+  background-image: url("data:image/svg+xml,%3Csvg width='64' height='64' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23064E3B' stroke-opacity='0.045' stroke-width='1'%3E%3Cpath d='M32 0L40 24L64 32L40 40L32 64L24 40L0 32L24 24Z'/%3E%3Ccircle cx='32' cy='32' r='8'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.islamic-emerald-bg {
+  background-color: #064E3B;
+  background-image: url("data:image/svg+xml,%3Csvg width='72' height='72' viewBox='0 0 72 72' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23D4AF5A' stroke-opacity='0.1' stroke-width='1'%3E%3Cpath d='M36 4L44 28L68 36L44 44L36 68L28 44L4 36L28 28Z'/%3E%3Crect x='22' y='22' width='28' height='28' transform='rotate(45 36 36)'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F4EFE6;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(6, 78, 59, 0.22);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(6, 78, 59, 0.38);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

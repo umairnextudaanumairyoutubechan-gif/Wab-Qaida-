@@ -1,0 +1,6 @@
+{
+  "name": "Noorani Qaida Academy",
+  "description": "A silent, reading-only Noorani Qaida educational platform featuring all 30 original Qaida Takhtis, zoom and annotation tools, Urdu explanations, Six Kalimas, daily Duas, and authentic Quranic Surahs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
